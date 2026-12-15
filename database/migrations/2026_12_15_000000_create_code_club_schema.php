@@ -3,10 +3,6 @@
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Support\Facades\DB;
 
-/**
- * The supplied PostgreSQL schema, unchanged except for one addition:
- * members.password_hash (members have to log in, the original schema had no password column).
- */
 return new class extends Migration
 {
     public function up(): void
